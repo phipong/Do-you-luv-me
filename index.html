@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do You Love Me?</title>
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            position: relative;
+        }
+        
+        .btn {
+            transition: all 0.2s ease;
+            position: absolute;
+        }
+        
+        .btn-yes {
+            z-index: 1; 
+            top: 70%;
+            left: 40%;
+            
+        }
+        
+        .btn-no {
+            z-index: 2;
+            left: 54%;
+            top: 70%;
+            
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media(max-width:575.98px){
+            .btn{
+                position: absolute;
+            }
+            .btn-yes {
+                left: 25%;
+            }
+
+            .btn-no {
+                left: 55%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="position-absolute top-0 start-50 ">
+            <img src="https://media.tenor.com/q6TFHs6wEqYAAAAj/sky-moon.gif" alt="">
+        </div>
+        <img src="https://media.tenor.com/DLcSf9luuAUAAAAM/quby-scared-please.gif" alt="">
+        <h1 style="font-family: monospace; padding-bottom: 15px;">Do you Luv me?</h1>
+        <div class="d-flex justify-content-between gap-3 mt-3 ">
+            <button id="yesBtn" class="btn bg-success px-4 py-2 text-white btn-yes">Yes</button>
+            <button id="noBtn" class="btn bg-danger px-4 py-2 text-white btn-no">No</button>
+        </div>
+       
+    </div>
+     
+</body>
+</html>
+<script src="move.js"></script>
